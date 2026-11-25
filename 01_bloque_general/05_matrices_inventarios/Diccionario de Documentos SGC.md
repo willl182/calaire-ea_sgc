@@ -1,6 +1,6 @@
 # Diccionario de Documentos SGC - CALAIRE-EA
 
-Actualizado: 2026-06-27  
+Actualizado: 2026-07-25  
 Fuente vigente: `P-PSEA-02 Matriz documental basica del PEA` y `mapa_navegacion_sgc_pea.html`.
 
 ## Convenciones
@@ -67,3 +67,6 @@ Fuente vigente: `P-PSEA-02 Matriz documental basica del PEA` y `mapa_navegacion_
 | `F-PSEA-16` | Competencia y autorizacion | Matriz de gestion | Evidencia de competencia y autorizacion operativa; se conserva en planificacion de ronda cuando aplique. | `P-PSEA-20`, `P-PSEA-03` |
 | `F-PSEA-17` | Evaluacion proveedores criticos | Registro de gestion | Evidencia de evaluacion de proveedores; se conserva en planificacion de ronda cuando aplique. | `P-PSEA-21`, `P-PSEA-03` |
 | `F-PSEA-18` | Comunicacion participantes | Formato maestro | Comunicaciones formales y evidencia de envio/respuesta. | `P-PSEA-05` |
+| `F-PSEA-19` | Acta de inicio de ronda | Registro nativo exportable | Genera DOCX para firma manual; conserva y publica solo PDF firmado. | `P-PSEA-03`, `P-PSEA-04`, `F-PSEA-03`, `F-PSEA-21` |
+| `F-PSEA-20` | Rotulado anonimo | Archivo interno | Controla archivo de rotulado y confirmacion `usadoEnRonda`; nunca se publica. | `P-PSEA-06`, `P-PSEA-19`, `F-PSEA-03` |
+| `F-PSEA-21` | Relacion de instrumentos Calaire usados | Registro nativo exportable | Inventario interno con identificacion, dos fotos, revision, validacion y exportaciones PDF/XLSX. | `P-PSEA-06`, `P-PSEA-20`, `F-PSEA-19` |

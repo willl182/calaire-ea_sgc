@@ -3,8 +3,8 @@
 **Codigo:** I-PSEA-02  
 **Tipo documental:** Instructivo  
 **Nombre:** Instructivo de uso de calaire-app por participante  
-**Version:** 1.0  
-**Fecha:** 2026-06-18  
+**Version:** 2.0  
+**Fecha:** 2026-07-25  
 **Estado:** Activo
 
 ---
@@ -97,7 +97,8 @@ El participante debe completar como minimo:
 | P-PSEA-08 | Flujo tecnico que recibe la informacion capturada. |
 | F-PSEA-03 | Registro de participacion y carga de datos del participante. |
 | F-PSEA-04 | Equipos e instrumentos exportados desde F-PSEA-03. |
-| F-PSEA-08 | Datos reportados por participante. |
+| F-PSEA-08 | Datos reportados por participante y registro de carga. |
+| F-PSEA-19 | Acta de inicio firmada que puede consultarse cuando se publique. |
 | I-PSEA-03 | Instructivo de administracion de rondas (uso interno). |
 
 ## 10. Limites
@@ -107,3 +108,64 @@ El participante debe completar como minimo:
 - No gobierna comunicaciones formales del PEA; debe alinearse con P-PSEA-05.
 - No describe la administracion interna de rondas; eso corresponde a I-PSEA-03.
 - No cubre el uso de pt_app; el analisis se documenta en I-PSEA-04 e I-PSEA-05.
+
+## Anexo A. Instalacion, calibracion y medicion
+
+### A.1 Preparacion e instalacion
+
+1. Verificar que equipo, conexiones, alimentación, gases y accesorios correspondan al plan de participación registrado.
+2. Instalar equipo en ubicación asignada y conservar código anónimo comunicado por organización.
+3. Evitar modificaciones no autorizadas en configuración, líneas o condiciones comunes de medición.
+4. Registrar cualquier desviación o incidencia por canal oficial antes de continuar.
+
+### A.2 Calibracion y verificacion
+
+1. Ejecutar verificaciones y calibraciones normales del método propio del participante.
+2. Usar patrones, gases y secuencias establecidos por su sistema de calidad.
+3. No aplicar ajustes extraordinarios orientados a modificar artificialmente resultado de ronda.
+4. Conservar registros propios de calibración y trazabilidad.
+
+### A.3 Medicion
+
+1. Operar equipo bajo condiciones normales documentadas por laboratorio.
+2. Cumplir ventanas y duración definidas en calendario y cronograma.
+3. Conservar datos originales sin sustitución, interpolación o eliminación no documentada.
+4. Reportar incidencias que puedan afectar integridad o comparabilidad.
+
+## Anexo B. Descarga, tratamiento y carga de datos
+
+### B.1 Archivo original
+
+Participante debe conservar y cargar archivo original producido por equipo o sistema de adquisición. Archivo original es obligatorio y no puede reemplazarse únicamente por hoja resumida.
+
+### B.2 Promedios horarios
+
+1. Calcular promedios horarios según ventanas definidas en cronograma.
+2. Cada promedio horario requiere mínimo 75 % de datos válidos esperados en intervalo.
+3. Si cobertura es menor, marcar resultado como no válido y documentar causa; no completar mediante datos inventados.
+4. Mantener trazabilidad entre archivo original, tratamiento aplicado y valores cargados.
+
+### B.3 Incertidumbre
+
+Reportar incertidumbre con método propio documentado del laboratorio. Para cada resultado incluir:
+
+- Unidad.
+- Incertidumbre reportada.
+- Factor de cobertura `k`.
+- Nivel de confianza.
+- Referencia al método o procedimiento usado.
+
+### B.4 Carga en F-PSEA-08
+
+1. Revisar ronda, analito, nivel, réplica, unidad y periodo antes de enviar.
+2. Cargar promedios horarios y metadatos requeridos en F-PSEA-08.
+3. Adjuntar archivo original obligatorio.
+4. Confirmar envío dentro del plazo del cronograma.
+5. Solicitar corrección por canal formal cuando ronda ya no permita edición.
+
+### B.5 Controles
+
+- No convertir unidades sin dejar evidencia de fórmula y factor usados.
+- No omitir resultados por desempeño esperado.
+- No compartir códigos, datos o resultados con otros participantes.
+- Cualquier exclusión debe quedar identificada, justificada y trazable.

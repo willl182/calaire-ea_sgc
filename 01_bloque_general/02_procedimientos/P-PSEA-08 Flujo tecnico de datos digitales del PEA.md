@@ -25,7 +25,8 @@ Aplica a datos, archivos CSV simples, exportaciones oficiales, registros de proc
 4. Generar subformatos de homogeneidad y estabilidad cuando aplique.
 5. Consolidar el dataset oficial para evaluacion de aptitud.
 6. Entregar resultados al modulo de analisis y al flujo de informe final.
-7. Clasificar CSV simples como evidencia oficial, soporte trazable, intermedio reproducible o transitorio.
+7. Aplicar los controles del Anexo B de `I-PSEA-02`: conservar archivos originales, calcular promedios horarios, verificar cobertura minima del 75 %, registrar incertidumbre, unidades, factor `k`, nivel de confianza y archivo `F-PSEA-08`.
+8. Clasificar CSV simples como evidencia oficial, soporte trazable, intermedio reproducible o transitorio.
 
 ## Matriz resumen de salidas
 
@@ -34,6 +35,8 @@ Aplica a datos, archivos CSV simples, exportaciones oficiales, registros de proc
 | `F-PSEA-10` | Registro de preprocesamiento | evidencia_oficial |
 | `F-PSEA-11A` | Datos preprocesados de homogeneidad | soporte_trazable |
 | `F-PSEA-11B` | Datos preprocesados de estabilidad | soporte_trazable |
+| `F-PSEA-11C` | Resultados de homogeneidad | evidencia_oficial |
+| `F-PSEA-11D` | Resultados de estabilidad | evidencia_oficial |
 | `F-PSEA-12` | Dataset oficial consolidado | evidencia_oficial |
 | `F-PSEA-13` | Informe final de resultados | evidencia_oficial |
 

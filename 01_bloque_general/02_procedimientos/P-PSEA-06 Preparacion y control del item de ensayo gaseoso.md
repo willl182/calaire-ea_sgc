@@ -27,8 +27,11 @@ No aplica al envio o recepcion fisica de items de ensayo, porque el esquema gene
 3. Configurar el sistema de generacion de acuerdo con el analito y el nivel requerido.
 4. Ejecutar estabilizacion inicial antes de registrar lecturas o exponer equipos participantes.
 5. Registrar condiciones de preparacion, controles aplicados, desviaciones y observaciones operativas.
-6. Generar o consolidar los datos necesarios para homogeneidad y estabilidad cuando aplique.
-7. Entregar los registros al flujo digital y estadistico definido en `P-PSEA-08` y `P-PSEA-07`.
+6. Cargar `F-PSEA-20`, aplicar el rotulado anonimo y confirmar `usadoEnRonda`; toda sustitucion reinicia la confirmacion.
+7. Diligenciar `F-PSEA-21` con minimo cuatro analizadores, un sistema de aire cero, un calibrador dinamico y un cilindro. Cada item debe incluir identificacion y dos fotos nuevas: vista general y placa/serial.
+8. Someter `F-PSEA-21` a validacion del coordinador. Cualquier edicion posterior revoca la validacion y las exportaciones vigentes.
+9. Generar o consolidar los datos necesarios para homogeneidad y estabilidad cuando aplique.
+10. Entregar los registros al flujo digital y estadistico definido en `P-PSEA-08` y `P-PSEA-07`.
 
 ## Salidas y registros
 

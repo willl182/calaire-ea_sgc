@@ -90,6 +90,9 @@ Este inventario usa la taxonomia vigente del SGC del PEA. Cuando exista conflict
 | `F-PSEA-16` | Matriz de competencia y autorizacion | Elaborado | `01_bloque_general/04_formatos_maestros/F-PSEA-16 Matriz de competencia autorizacion.md` |
 | `F-PSEA-17` | Evaluacion de proveedores criticos | Elaborado | `01_bloque_general/04_formatos_maestros/F-PSEA-17 Evaluacion de proveedores criticos.md` |
 | `F-PSEA-18` | Comunicacion participantes | Preliminar / implementado | `01_bloque_general/04_formatos_maestros/F-PSEA-18 Comunicacion participantes.md` |
+| `F-PSEA-19` | Acta de inicio de ronda | Elaborado | `01_bloque_general/04_formatos_maestros/F-PSEA-19 Acta de inicio de ronda.md` |
+| `F-PSEA-20` | Rotulado anonimo | Placeholder controlado | `01_bloque_general/04_formatos_maestros/F-PSEA-20 Rotulado anonimo.md` |
+| `F-PSEA-21` | Relacion de instrumentos Calaire usados | Elaborado | `01_bloque_general/04_formatos_maestros/F-PSEA-21 Relacion de instrumentos Calaire usados.md` |
 
 ## Regla de cierre
 

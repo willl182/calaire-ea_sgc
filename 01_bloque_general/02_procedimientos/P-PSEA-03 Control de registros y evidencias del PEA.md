@@ -16,7 +16,7 @@ Aplica a registros, formatos diligenciados, evidencias tecnicas, exportaciones d
 4. Los datos provenientes de `calaire-app` y `pt_app` deben conservar trazabilidad de aplicativo, version o exportacion cuando aplique.
 5. Los CSV tecnicos solo se conservan como evidencia cuando soportan una decision, calculo, validacion, trazabilidad de datos o reconstruccion del resultado.
 6. Cada evidencia se guarda en la etapa que la genera o la usa principalmente.
-7. La raiz de cada ronda debe permanecer limpia: solo contiene `checklist_ronda.md` y las siete carpetas de etapa.
+7. La raiz de cada ronda debe permanecer limpia: solo contiene `checklist_ronda.md` y las carpetas de etapa controladas, incluida la etapa logica `02A_inicio_ronda`.
 
 ## Estructura simple de ronda
 
@@ -30,6 +30,7 @@ La estructura minima de una ronda es:
     checklist_ronda.md
     01_planificacion_ronda/
     02_comunicaciones_participantes/
+    02A_inicio_ronda/
     03_preparacion_item/
     04_datos_y_preprocesamiento/
     05_homogeneidad_estabilidad/
@@ -37,7 +38,7 @@ La estructura minima de una ronda es:
     07_cierre_sgc/
 ```
 
-La raiz de la ronda solo contiene `checklist_ronda.md` y las siete carpetas de etapa. La regla de archivo es simple: cada evidencia se conserva en la etapa que la genera o la usa principalmente. Las copias diligenciadas de formatos maestros se guardan en la carpeta de la ronda; los formatos maestros permanecen en `01_bloque_general/04_formatos_maestros/`.
+La raiz de la ronda solo contiene `checklist_ronda.md` y las carpetas de etapa controladas. `02A_inicio_ronda` conserva el acta `F-PSEA-19` firmada. La regla de archivo es simple: cada evidencia se conserva en la etapa que la genera o la usa principalmente. Las copias diligenciadas de formatos maestros se guardan en la carpeta de la ronda; los formatos maestros permanecen en `01_bloque_general/04_formatos_maestros/`.
 
 La estructura inicial puede generarse con:
 
@@ -102,6 +103,9 @@ El script `crear_estructura_ronda.sh` y la plantilla `plantilla_checklist_ronda.
 | `F-PSEA-15` | Registro de apelaciones | Coordinacion / SGC | Cuando se presenta apelacion | Responsable SGC | Registro de gestion | `P-PSEA-18` |
 | `F-PSEA-16` | Matriz de competencia y autorizacion | Responsable SGC | Antes y durante ejecucion | Responsable SGC | Matriz de soporte | `P-PSEA-20` |
 | `F-PSEA-17` | Evaluacion de proveedores criticos | Responsable SGC | Seleccion/evaluacion de proveedor | Responsable SGC | Registro de gestion | `P-PSEA-21` |
+| `F-PSEA-19` | Acta de inicio de ronda | `calaire-app` / coordinacion | Inicio presencial | Coordinacion del PEA | Registro oficial firmado | `P-PSEA-24`, `F-PSEA-03`, `F-PSEA-21` |
+| `F-PSEA-20` | Rotulado anonimo | Responsable tecnico | Preparacion e inicio | Responsable tecnico | Archivo interno | `P-PSEA-06`, `P-PSEA-19` |
+| `F-PSEA-21` | Relacion de instrumentos Calaire usados | Responsable tecnico / `calaire-app` | Preparacion e inicio | Tecnico y coordinador | Registro nativo validado | `P-PSEA-06`, `P-PSEA-20` |
 | CSV exportado desde `calaire-app` | Exportacion operativa de datos | `calaire-app` | Transferencia a analisis | Responsable de datos | Anexo digital trazable si se conserva | `P-PSEA-08`, `F-PSEA-09` |
 | CSV preprocesado o consolidado | Archivo de trabajo reproducible | `pt_app` | Preprocesamiento / consolidacion | Responsable de datos | Evidencia tecnica si soporta resultados | `P-PSEA-08`, `F-PSEA-10`, `F-PSEA-12` |
 
